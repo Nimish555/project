@@ -1,0 +1,139 @@
+.job-analysis-page {
+    padding: 28px;
+    width: 100%;
+}
+
+.job-analysis-header {
+    margin-bottom: 28px;
+}
+
+.analysis-tag {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #7774e8;
+}
+
+.job-analysis-header h1 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.job-analysis-header p {
+    color: #777;
+    font-size: 14px;
+}
+
+.analysis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.analysis-card {
+    background: white;
+    border: 1px solid #dce1ed;
+    border-radius: 12px;
+    padding: 25px;
+    min-width: 0;
+}
+
+.analysis-card h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.analysis-card p {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 22px;
+}
+
+.resume-upload-box {
+    min-height: 190px;
+    border: 2px dashed #cbd3e5;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    gap: 12px;
+    text-align: center;
+}
+
+.resume-upload-box:hover {
+    border-color: #7774e8;
+    background: #f8f8ff;
+}
+
+.upload-icon {
+    font-size: 30px;
+    color: #7774e8;
+}
+
+.resume-upload-box small {
+    color: #888;
+}
+
+.selected-file {
+    color: #21885c;
+    margin-top: 14px;
+    font-size: 13px;
+}
+
+.job-description-input {
+    width: 100%;
+    height: 190px;
+    padding: 14px;
+    border: 1px solid #dce1ed;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.job-description-input:focus {
+    border-color: #7774e8;
+}
+
+.character-count {
+    text-align: right;
+    color: #888;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.analysis-action {
+    margin-top: 25px;
+}
+
+.analyze-button {
+    background: #19264e;
+    color: white;
+    border: none;
+    padding: 16px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.analyze-button:hover {
+    background: #293b72;
+}
+
+.analyze-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .analysis-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .job-analysis-page {
+        padding: 16px;
+    }
+}

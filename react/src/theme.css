@@ -1,0 +1,30 @@
+/* "Answer sheet" theme: ruled paper, ink blue, examiner's red */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap");
+body .dash {
+  --paper: #f7f8f5; --card: #fff; --ink: #17234a; --ink-2: #223163; --muted: #5d657d;
+  --line: #d5dbe8; --lime: #dfe7ff; --lilac: #e9edf7; --sky: #e4eefb; --peach: #fde6e2; --coral: #c8372d; --radius: 6px;
+  font-family: "IBM Plex Sans", system-ui, sans-serif; color: var(--ink);
+  background: linear-gradient(90deg, transparent 112px, #c8372d40 112px 113px, transparent 113px),
+    repeating-linear-gradient(var(--paper) 0 31px, #e3e8f2 31px 32px);
+}
+body .dash h1, body .dash h2, body .dash h3 { font-family: "Source Serif 4", Georgia, serif; letter-spacing: 0; }
+body .dash .card, body .dash .hero, body .dash .score-card, body .dash .tile, body .dash .soon {
+  border: 1px solid var(--line); border-radius: 6px; box-shadow: 3px 3px 0 #17234a14; animation: none; transform: none;
+}
+body .dash .hero, body .dash .score-card { background: #fff; color: var(--ink); border-top: 4px solid var(--ink); }
+body .dash .hero :is(h1, h1 em, p), body .dash .score-card :is(strong, span, p) { color: var(--ink); font-style: normal; }
+body .dash .hero-glow, body .dash .hero-grid, body .dash .ticker { display: none; }
+body .dash .ring-track { stroke: var(--line); }
+body .dash .ring-fill { stroke: var(--coral); filter: none; }
+body .dash .btn { border-radius: 4px; }
+body .dash .btn-primary { background: var(--ink); color: #fff; }
+body .dash .btn-ghost { color: var(--ink); border: 1px solid var(--ink); }
+body .dash .chip { background: none; color: var(--coral); border: 1px solid var(--coral); border-radius: 4px; }
+body .dash .dock-link { border-radius: 4px; }
+body .dash :is(select, input:not([type="radio"]), textarea) {
+  width: 100%; padding: 10px 12px; font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 4px;
+}
+body .dash :focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
+body .dash td, body .dash th { padding: 10px 6px; border-bottom: 1px solid var(--line); }
+body .dash textarea.code, body .dash pre { font-family: ui-monospace, Consolas, monospace; font-size: 14px; white-space: pre-wrap; }
+body .dash .split { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); align-items: start; }
